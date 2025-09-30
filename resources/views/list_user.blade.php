@@ -1,19 +1,19 @@
-@extends('layout.app')
+@extends('layouts.app')
 
 @section('content')
 <h1>Daftar Pengguna</h1>
 
 <table>
-    <head>
+    <thead>
         <tr>
             <th>ID</th>
             <th>Nama</th>
             <th>NPM</th>
             <th>Kelas</th>
         </tr>
-    </head>
+    </thead>
 
-    <body>
+    <tbody>
         @foreach ($users as $user)
         <tr>
             <td>{{ $user->id }}</td>
@@ -22,7 +22,7 @@
             <td>{{ $user->nama_kelas }}</td>
         </tr>
         @endforeach
-    </body>
+    </tbody>
 </table>
 
 @endsection
